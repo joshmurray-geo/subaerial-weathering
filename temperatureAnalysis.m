@@ -1,5 +1,5 @@
 %% read in the data from O'Connor 2004
-tmp = readtable('oconnor04appendix.xls', 'sheet', 'marsAnalysis');
+tmp = readtable('oconnor04appendix_reproduced.xls', 'sheet', 'marsAnalysis');
 
 %% columns for time, final carbonation, temperature, co2, and grainsize
 ts = tmp.Time_H;
