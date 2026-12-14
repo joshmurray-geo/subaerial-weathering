@@ -5,7 +5,7 @@ dryPerplexInput.dat – an example Perple_X input file used to generate our subs
 dryPerplex_minModes.tab, solidSolution.tab, and totalComp.tab are those outputs. Mineral abundances, solid solution 
 composition, and bulk composition of the system, respectively. 
 
-for the rate calculation, we include the following data: thompsonLoringWaterFilms.xlsx, oconnor04appendix.xls, tempParameters.mat,
+for the rate calculation, we include the following data: thompsonLoringWaterFilms.xlsx, oconnor04appendix_reproduced.xls, tempParameters.mat,
 and mlParameters.mat, calculatedRates.mat. The first two are data from Thompson et al., 2024 and O'Connor et al., 2004 (see text). The .mat files are 
 vectors of fit parameters used to extrapolate for our rate calculation, as well as the calculated carbonation rates for the climate measured by curiosity, perseverance, and phoenix. 
 
